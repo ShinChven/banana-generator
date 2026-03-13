@@ -1,0 +1,1 @@
+Expand this image to {TARGET_ASPECT_RATIO} aspect ratio. Maintain the character identity, **eye color**, clothing, and style. Seamlessly extend the background and environment to fill the new space vertically. Professional gravure photography style, high quality. 

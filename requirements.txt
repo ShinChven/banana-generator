@@ -1,0 +1,9 @@
+certifi
+charset-normalizer
+dotenv
+idna
+pillow
+python-dotenv
+requests
+urllib3
+google-genai

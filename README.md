@@ -39,9 +39,9 @@ Create a `.env` file in the project root to store API keys and application setti
 - `RUNNINGHUB_API_KEY`: Required when using the **RunningHub** backend.
 
 ### RunningHub referral
-- RunningHub invite link: https://www.runninghub.ai/?inviteCode=z7nlf2ud
+- RunningHub invite link: [https://www.runninghub.ai/?inviteCode=z7nlf2ud](https://www.runninghub.ai/?inviteCode=z7nlf2ud)
 - Nano Banana pricing: $0.02 per 4K image generation.
-- Low-price model link: https://www.runninghub.ai/call-api/api-detail/2027196343409463297?inviteCode=z7nlf2ud
+- Low-price model link: [https://www.runninghub.ai/call-api/api-detail/2027196343409463297?inviteCode=z7nlf2ud](https://www.runninghub.ai/call-api/api-detail/2027196343409463297?inviteCode=z7nlf2ud)
 
 ### General settings
 - `CONCURRENCY_LIMIT`: Number of generation tasks to run in parallel. Default: `1`.
